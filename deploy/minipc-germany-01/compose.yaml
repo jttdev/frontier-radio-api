@@ -6,7 +6,7 @@ services:
       args:
         ALPINE_MIRROR: ${ALPINE_MIRROR:-https://dl-cdn.alpinelinux.org/alpine}
     image: jttdev/frontier-radio-api:local
-    restart: unless-stopped
+    restart: always
     ports:
       # This host also has a WireGuard interface. Bind the emulated Frontier
       # endpoints only to the Germany LAN address.
