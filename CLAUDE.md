@@ -214,6 +214,8 @@ plain HTTP.
 | 1016 | Radio Swiss Classic | no | `http://stream.srg-ssr.ch/srgssr/rsc_de/aac/192` |
 | 1017 | TOGGO Radio | no | `http://radio.toggo.de/live/mp3-192` |
 | 1018 | Radio TEDDY | no | `http://streamtdy.ir-media-tec.com/live/mp3-128/web/play.mp3` |
+| 1019 | SomaFM Space Station Soma | no | `http://ice3.somafm.com/spacestation-128-mp3` |
+| 1020 | SomaFM Mission Control | no | `http://ice3.somafm.com/missioncontrol-128-mp3` |
 
 Station IDs are list indices plus 1000 and can change if the stored list is
 reordered.

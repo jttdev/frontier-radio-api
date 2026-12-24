@@ -19,7 +19,9 @@ scaled-down press logo.
 | `radio-swiss-jazz.png` | Radio Swiss Jazz | `/assets/150x150/81/30/775522.png` |
 | `radio-swiss-pop.png` | Radio Swiss Pop | `/assets/150x150/29/07/458975.png` |
 | `solar-radio.png` | Solar Radio | `/assets/150x150/16/63/420280.png` |
+| `somafm-mission-control.png` | SomaFM Mission Control | `/assets/150x150/41/30/941729.png` |
 | `somafm-seven-inch-soul.png` | SomaFM Seven Inch Soul | `/assets/150x150/74/18/302962.png` |
+| `somafm-space-station-soma.png` | SomaFM Space Station Soma | `/assets/150x150/18/89/477295.png` |
 | `starpoint-radio.png` | Starpoint Radio | `/assets/150x150/29/59/100404.png` |
 | `superfly-fm.png` | Superfly FM | `/assets/150x150/90/44/630117.png` |
 | `wdr2-rheinland.png` | WDR 2 Rheinland | `/assets/150x150/35/03/767379.png` |
